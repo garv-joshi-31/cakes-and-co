@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cakes &amp; Co. Bhopal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">Cakes &amp; Co.</a>
+  <nav aria-label="Main">
+    <a href="#menu">Cakes</a>
+    <a href="#offers">Offers</a>
+    <a href="#about">About</a>
+    <a href="#visit">Contact</a>
+  </nav>
+  <button class="cart-btn" id="openCart" type="button" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+</header>
+
+<main id="top">
+
+<section class="band hero">
+  <div>
+    <h1>Cakes &amp; Co.</h1>
+    <p class="lead">Order cakes for birthdays and other occasions. Pick a cake below, add it to your cart and send us your order on WhatsApp.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#menu">See cakes</a>
+      <a class="btn ghost" href="#offers">Offers</a>
+    </div>
+    <p class="open-now" id="openNow" aria-live="polite"></p>
+  </div>
+  <div class="hero-art" id="heroArt">
+    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A cute cartoon birthday cake with a smiling face and a lit candle">
+      <g fill="#fff" fill-opacity=".55"><circle cx="40" cy="250" r="3"/><circle cx="262" cy="248" r="2.5"/><circle cx="270" cy="40" r="2"/><circle cx="26" cy="90" r="2"/></g>
+      <g transform="translate(52 62)"><path class="twinkle" d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5Z" fill="#C9B2F0"/></g>
+      <g transform="translate(250 72)"><path class="twinkle" style="animation-delay:.8s" d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2Z" fill="#F4A6C4"/></g>
+      <g transform="translate(42 170)"><path class="twinkle" style="animation-delay:1.5s" d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8Z" fill="#F4A6C4"/></g>
+      <g transform="translate(262 168)"><path class="twinkle" style="animation-delay:2s" d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2Z" fill="#C9B2F0"/></g>
+      <g transform="translate(236 118)"><path class="drift" d="M0 5 C-9 -4 -4 -11 0 -6 C4 -11 9 -4 0 5Z" fill="#F4A6C4"/></g>
+      <g transform="translate(66 124)"><path class="drift" style="animation-delay:1.4s" d="M0 4 C-7 -3 -3 -9 0 -5 C3 -9 7 -3 0 4Z" fill="#C9B2F0"/></g>
+      <ellipse cx="150" cy="254" rx="108" ry="16" fill="#fff" stroke="#5B4670" stroke-width="2.2"/>
+      <g class="bob">
+        <path d="M70 150 v90 q80 22 160 0 v-90z" fill="#DCCBF5" stroke="#5B4670" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M70 150 Q70 184 84 184 Q98 184 98 164 Q98 194 114 194 Q130 194 130 166 Q132 182 148 182 Q164 182 166 164 Q170 196 186 196 Q202 196 204 168 Q208 188 220 188 Q230 186 230 150Z" fill="#FFC9DC" stroke="#5B4670" stroke-width="2.2" stroke-linejoin="round"/>
+        <ellipse cx="150" cy="150" rx="80" ry="20" fill="#FFE3EE" stroke="#5B4670" stroke-width="2.2"/>
+        <circle cx="108" cy="150" r="3.5" fill="#C9B2F0"/><circle cx="190" cy="152" r="3.5" fill="#F4A6C4"/><circle cx="128" cy="160" r="3" fill="#F4A6C4"/><circle cx="176" cy="161" r="3" fill="#C9B2F0"/>
+        <rect x="144" y="104" width="12" height="42" rx="2" fill="#F8B4CC" stroke="#5B4670" stroke-width="2"/>
+        <path d="M144 118 l12 -6 M144 130 l12 -6" stroke="#fff" stroke-width="3" opacity=".8"/>
+        <path class="flame" d="M150 76 Q139 92 150 102 Q161 92 150 76Z" fill="#FFC857" stroke="#E8913A" stroke-width="1.8"/>
+        <circle cx="123" cy="214" r="4.2" fill="#5B4670"/><circle cx="177" cy="214" r="4.2" fill="#5B4670"/>
+        <circle cx="124.5" cy="212.5" r="1.3" fill="#fff"/><circle cx="178.5" cy="212.5" r="1.3" fill="#fff"/>
+        <ellipse cx="106" cy="224" rx="9" ry="5.5" fill="#F8A5C2" opacity=".85"/><ellipse cx="194" cy="224" rx="9" ry="5.5" fill="#F8A5C2" opacity=".85"/>
+        <path d="M141 221 q9 9 18 0" fill="none" stroke="#5B4670" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="offers">
+  <h2>Offers</h2>
+  <div class="offer-grid">
+    <article class="offer">
+      <span class="label">25% off</span>
+      <h3>Birthday discount</h3>
+      <p>Enter your date of birth at checkout. If your pickup date is your birthday, you get 25% off the order.</p>
+    </article>
+    <article class="offer">
+      <span class="label">Free bento cake</span>
+      <h3>Every 5th cake</h3>
+      <p>Buy 5 cakes and get a 250 g bento cake free with the fifth one. Add your phone number at checkout and your stamps are counted.</p>
+      <div class="stamps" id="stampCard" aria-label="Your stamp card"></div>
+      <small class="tiny" id="stampText">Enter your phone number at checkout to see your stamps.</small>
+    </article>
+  </div>
+</section>
+
+<section class="band pink" id="menu">
+  <div class="section-head">
+    <h2>Cakes</h2>
+    <p>Choose a size and add it to your cart.</p>
+  </div>
+  <div class="filters" id="filters" role="tablist" aria-label="Filter cakes"></div>
+  <div class="grid" id="productGrid"></div>
+  <p class="note">Prices and flavours shown here are a sample menu. For a custom cake, please call or message us.</p>
+</section>
+
+<section class="band" id="about">
+  <div class="about-text">
+    <h2>About us</h2>
+    <p>Cakes &amp; Co. is a bakery at Aakriti Eco City, Bawadiya Kalan, Bhopal. You can order cakes for birthdays, anniversaries and other occasions, and collect them from the shop.</p>
+    <p>This website lets you choose a cake, check the offers and send your order straight to us.</p>
+  </div>
+</section>
+
+<section class="band lav" id="visit">
+  <h2>Contact and opening hours</h2>
+  <div class="visit-grid">
+    <div class="card">
+      <h3>Address</h3>
+      <p id="addr"></p>
+    </div>
+    <div class="card">
+      <h3>Opening hours</h3>
+      <table class="hours" id="hoursTable"></table>
+    </div>
+    <div class="card">
+      <h3>Phone</h3>
+      <p class="phone" id="phoneText"></p>
+      <div class="btns">
+        <a class="btn small" id="phoneLink">Call</a>
+        <button class="btn small ghost" id="copyPhone" type="button">Copy</button>
+        <a class="btn small ghost" id="waLink" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <form class="inquiry" id="inquiryForm">
+    <h3>Send us a message</h3>
+    <p class="tiny">Ask about a custom cake or anything else.</p>
+    <div class="row">
+      <label for="iName">Your name<input id="iName" name="name" required autocomplete="name"></label>
+      <label for="iPhone">Phone<input id="iPhone" name="phone" type="tel" required inputmode="numeric" autocomplete="tel"></label>
+    </div>
+    <label for="iMsg">Message<textarea id="iMsg" name="msg" rows="3" required placeholder="Flavour, size, date, message on the cake..."></textarea></label>
+    <button class="btn" type="submit">Prepare message</button>
+    <div class="sendbox" id="inqBox" hidden>
+      <p style="margin:0 0 10px">Your message is ready. Tap below to send it on WhatsApp.</p>
+      <a class="btn" id="inqLink" target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <p>Cakes &amp; Co. · Aakriti Eco City, Bawadiya Kalan, Bhopal</p>
+  <p>Website built as a student project for a local business.</p>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Your cart" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Your cart</h2>
+    <button class="x" id="closeCart" type="button" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="drawer-body">
+    <ul class="items" id="cartItems"></ul>
+    <p class="empty" id="cartEmpty">Your cart is empty.</p>
+
+    <div class="checkout" id="checkout" hidden>
+      <h3>Pickup details</h3>
+      <label for="cName">Your name<input id="cName" autocomplete="name"></label>
+      <label for="cPhone">Phone number<input id="cPhone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile"></label>
+      <div class="row">
+        <label for="cDate">Pickup date<input id="cDate" type="date"></label>
+        <label for="cTime">Pickup time<input id="cTime" type="time"></label>
+      </div>
+      <label for="cDob">Date of birth <small>(optional, for the birthday discount)</small><input id="cDob" type="date"></label>
+      <label for="cMsg">Message on the cake <small>(optional)</small><input id="cMsg" maxlength="40" placeholder="Happy Birthday Riya"></label>
+
+      <dl class="totals" id="totals"></dl>
+      <p class="perk" id="perkMsg" hidden></p>
+
+      <div class="pay">
+        <button class="btn" id="reviewBtn" type="button">Review order</button>
+      </div>
+
+      <div class="sendbox" id="sendBox" hidden>
+        <pre id="orderPre"></pre>
+        <div class="pay">
+          <a class="btn" id="waSend" target="_blank" rel="noopener">Send order on WhatsApp</a>
+          <a class="btn ghost" id="upiSend" hidden>Pay with UPI app</a>
+          <button class="btn ghost small" id="copyOrder" type="button">Copy order text</button>
+        </div>
+        <p class="tiny" style="margin:0">The order is placed when you send the WhatsApp message. We will confirm it there.</p>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
